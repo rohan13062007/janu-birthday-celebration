@@ -91,7 +91,7 @@ interface Remaining {
   seconds: number;
 }
 
-const DEFAULT_TARGET = new Date('2026-11-27 T00:00:00+05:30');
+const DEFAULT_TARGET = new Date('2026-11-27T00:00:00+05:30');
 
 async function getRemaining(targetTime: number) {
   const res = await fetch('/api/time', { cache: 'no-store' });
